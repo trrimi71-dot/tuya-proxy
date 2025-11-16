@@ -1,0 +1,14 @@
+{
+  "name": "tuya-proxy",
+  "version": "1.0.0",
+  "main": "tuya-proxy-with-fixie.js",
+  "scripts": {
+    "start": "node tuya-proxy-with-fixie.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
